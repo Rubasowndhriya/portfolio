@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificates | Rubasowndhriya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-wrap">
+    <div class="bg-image"></div>
+    <div class="bg-overlay"></div>
+    <div class="bg-gradient"></div>
+    <div class="bg-grain"></div>
+  </div>
+
+  <header class="header glass">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span class="brand-text">Rubasowndhriya</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="education.html">Education</a>
+        <a href="certificates.html" class="active">Certificates</a>
+        <a href="contact.html" class="btn btn-sm">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+  </header>
+
+  <div class="mobile-menu glass" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="education.html">Education</a>
+    <a href="certificates.html" class="active">Certificates</a>
+    <a href="contact.html" class="btn btn-full">Contact</a>
+  </div>
+
+  <main class="main container">
+    <section class="page-head reveal">
+      <h1>Certificates</h1>
+      <p class="muted">My certifications and achievements.</p>
+    </section>
+
+    <section class="section reveal">
+      <div class="cert-grid">
+        <article class="cert-card glass reveal">
+          <h3>Microsoft Certificate</h3>
+          <img src="tata strive.jpeg" alt="Microsoft Certificate">
+          <p class="muted">Tata Strive • 2024</p>
+          <div class="certificate-card" onclick="openCert(this)">
+          </div>
+          <div class="cert-modal" id="certModal">
+              <span class="close" onclick="closeCert()">&times;</span>
+              <img id="modalImg">
+          </div>  
+        </article>
+
+        <article class="cert-card glass reveal" style="transition-delay: 90ms;">
+          <h3>Workshop</h3>
+          <img src="nxt wawe workshop.jpeg" alt="Workshop Certificate">
+          <p class="muted">Nxt wave • 2024</p>
+           <div class="certificate-card" onclick="openCert(this)">
+          </div>
+          <div class="cert-modal" id="certModal">
+              <span class="close" onclick="closeCert()">&times;</span>
+              <img id="modalImg">
+          </div>  
+          
+        </article>
+
+        <article class="cert-card glass reveal" style="transition-delay: 180ms;">
+          <h3>Seminar Participation</h3>
+          <img src="physics seminar.jpeg" alt="National level seminar Certificate">
+          <p class="muted">National  • 2024</p>
+           <div class="certificate-card" onclick="openCert(this)">
+          </div>
+          <div class="cert-modal" id="certModal">
+              <span class="close" onclick="closeCert()">&times;</span>
+              <img id="modalImg">
+          </div>  
+        </article>
+
+        <article class="cert-card glass reveal" style="transition-delay: 180ms;">
+          <h3>Seminar Participation</h3>
+          <img src="chemistry seminar.jpeg" alt="state level seminar Certificate">
+          <p class="muted"> state • 2024</p>
+           <div class="certificate-card" onclick="openCert(this)">
+          </div>
+          <div class="cert-modal" id="certModal">
+              <span class="close" onclick="closeCert()">&times;</span>
+              <img id="modalImg">
+          </div> 
+        </article> 
+
+
+         <article class="cert-card glass reveal" style="transition-delay: 180ms;">
+          <h3> Quiz Participation</h3>
+          <img src="marketing Quiz.jpeg" alt="Participation Certificate">
+          <p class="muted">Marketing club • 2025</p>
+           <div class="certificate-card" onclick="openCert(this)">
+          </div>
+          <div class="cert-modal" id="certModal">
+              <span class="close" onclick="closeCert()">&times;</span>
+              <img id="modalImg">
+          </div>  
+          
+        </article>
+         <article class="cert-card glass reveal" style="transition-delay: 180ms;">
+          <h3>Cloud foundation certificate</h3>
+          <img src="aws.jpeg" alt="course completion Certificate">
+          <p class="muted">AWS academy • 2025</p>
+           <div class="certificate-card" onclick="openCert(this)">
+          </div>
+          <div class="cert-modal" id="certModal">
+              <span class="close" onclick="closeCert()">&times;</span>
+              <img id="modalImg">
+          </div>  
+          
+        </article>
+         <article class="cert-card glass reveal" style="transition-delay: 180ms;">
+          <h3>webinar Participation</h3>
+          <img src="webinar.jpeg" alt="webinar Certificate">
+          <p class="muted">Brand Monk academy • 2026</p>
+           <div class="certificate-card" onclick="openCert(this)">
+          </div>
+          <div class="cert-modal" id="certModal">
+              <span class="close" onclick="closeCert()">&times;</span>
+              <img id="modalImg">
+          </div>  
+          
+        </article>
+      </div>
+    </section>
+
+     <footer class="footer">
+       <div class="social-icons">
+        <a href="https://www.linkedin.com/in/rubasowndhriya-a-5a81113a8" target="_blank" aria-label="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://github.com/Rubasowndhriya" target="_blank" aria-label="GitHub">
+        <i class="fab fa-github"></i>
+        </a>
+
+        <a href="mailto:rubaarasu839@outlook.com" aria-label="Email">
+        <i class="fas fa-envelope"></i>
+        </a>
+
+        <a href="https://www.instagram.com/ruba_arasu?igsh=MXZ5a3QwanNpZXQzOQ==" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+        </a>
+       </div>
+      
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
